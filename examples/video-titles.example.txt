@@ -1,0 +1,4 @@
+# Example video title list — one "DATE | Title" per line.
+2025-01-08 | Python Virtual Environments in 60 Seconds
+2025-01-15 | Git Dotfiles Backup, Start to Finish
+2025-01-22 | Five tmux Tricks I Use Every Day
